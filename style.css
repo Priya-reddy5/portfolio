@@ -1,0 +1,81 @@
+:root {
+  --brand: #0d6efd;     /* Bootstrap primary */
+  --ink: #0b1324;
+  --muted: #6c757d;
+  --surface: #ffffff;
+  --soft: #f8f9fa;
+  --ring: rgba(13,110,253,.25);
+}
+
+/* ===== Base ===== */
+html { scroll-behavior: smooth; }
+body { color: var(--ink); }
+.section-pad { padding: 80px 0; }
+.footer-small { font-size: .95rem; opacity: .85; }
+
+/* ===== Hero ===== */
+/* Hero — make gradient visible */
+.hero-section {
+  position: relative;
+  padding: 110px 0 90px;
+  background: linear-gradient(180deg,#e6f0ff 0%, #ffffff 85%);
+  overflow: clip;
+}
+
+.hero-img { max-height: 420px; object-fit: cover; }
+.hero-blur {
+  position: absolute; inset: auto -20% -30% -20%;
+  height: 220px;
+  background: radial-gradient(60% 60% at 50% 0%, rgba(13,110,253,.12), rgba(13,110,253,0) 70%);
+  filter: blur(20px);
+  pointer-events: none;
+}
+
+/* ===== Mini info cards (About) ===== */
+.small-cards .mini-card {
+  background: var(--soft);
+  border: 1px solid #e9ecef;
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.mini-title { font-size: .85rem; color: var(--muted); }
+.mini-text { font-weight: 600; }
+
+/* ===== Skill cards ===== */
+.skill-card {
+  background: var(--surface);
+  border: 1px solid #e9ecef;
+  border-radius: 16px;
+  padding: 22px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.skill-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+/* ===== Projects ===== */
+.project-card img {
+  height: 190px;
+  object-fit: cover;
+}
+.project-card .card-body { padding: 16px; }
+
+/* ===== Contact form ===== */
+.contact-form .form-control:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 .25rem var(--ring);
+}
+
+/* ===== Utilities ===== */
+/* After — pick ONE */
+.bg-body { background: #87CEEB; }              /* light blue */
+.bg-body { background: #fff3cd; }              /* pale yellow */
+.bg-body {
+  background: linear-gradient(180deg,#eaf2ff 0%, #ffffff 70%);
+}
+/* ===== Responsive tweaks ===== */
+@media (max-width: 576px) {
+  .section-pad { padding: 64px 0; }
+  .hero-section { padding: 90px 0 70px; }
+}

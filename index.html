@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Priya • Portfolio</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Your custom CSS (after Bootstrap so it can override) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-body">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Priya K</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="mainNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary ms-lg-3">Hire Me</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-6">
+          <span class="badge rounded-pill text-bg-primary mb-3">Open to Work</span>
+          <h1 class="display-5 fw-bold lh-tight">Hi, I’m <span class="text-primary">Priya K</span></h1>
+          <p class="lead text-muted mt-3">
+            Front-End Developer • UI/UX Learner •.  
+            I build clean, fast and responsive web apps with Bootstrap, HTML, CSS, and JS.
+          </p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#projects" class="btn btn-primary btn-lg">See Projects</a>
+            <a href="#contact" class="btn btn-outline-secondary btn-lg">Contact</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="https://picsum.photos/seed/portfolio-hero/680/420" alt="Profile"
+               class="img-fluid rounded-4 shadow hero-img">
+        </div>
+      </div>
+    </div>
+    <div class="hero-blur"></div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-5">
+          <img src="https://picsum.photos/seed/about-img/600/420" class="img-fluid rounded-4 shadow-sm" alt="About me">
+        </div>
+        <div class="col-md-7">
+          <h2 class="fw-bold mb-3">About Me</h2>
+          <p class="mb-3 text-muted">
+            I enjoy turning complex problems into simple, beautiful interfaces. I’m currently focusing on
+            responsive layouts, accessibility, and component-driven UI using Bootstrap utilities and grid.
+          </p>
+          <div class="row g-3 small-cards">
+            <div class="col-6 col-lg-4">
+              <div class="mini-card">
+                <div class="mini-title">Degree</div>
+                <div class="mini-text">BCA</div>
+              </div>
+            </div>
+            <div class="col-6 col-lg-4">
+              <div class="mini-card">
+                <div class="mini-title">Location</div>
+                <div class="mini-text">India</div>
+              </div>
+            </div>
+            <div class="col-6 col-lg-4">
+              <div class="mini-card">
+                <div class="mini-title">Roles</div>
+                <div class="mini-text">Front-End, Intern, Freelance</div>
+              </div>
+            </div>
+          </div>
+          <a href="#projects" class="btn btn-dark mt-3">Explore Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section-pad bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-1 text-center">Skills</h2>
+      <p class="text-center text-muted mb-5">Core tools and technologies I use.</p>
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <div class="skill-card">
+            <h5>HTML</h5>
+            <p class="mb-0">Semantic, SEO-friendly.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="skill-card">
+            <h5>CSS / Bootstrap</h5>
+            <p class="mb-0">Responsive UI, grid & utilities.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="skill-card">
+            <h5>JavaScript</h5>
+            <p class="mb-0">ES6+, DOM, basic fetch.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="skill-card">
+            <h5>Git / GitHub</h5>
+            <p class="mb-0">Version control & CI basics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-center">Projects</h2>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <article class="card project-card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/project1/800/520" class="card-img-top" alt="Landing page">
+            <div class="card-body">
+              <h5 class="card-title">Modern Landing Page</h5>
+              <p class="card-text text-muted">Responsive hero, navbar, and grid with Bootstrap utilities.</p>
+              <div class="d-flex gap-2">
+                <a href="#" class="btn btn-outline-primary btn-sm">Live</a>
+                <a href="#" class="btn btn-outline-secondary btn-sm">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <article class="card project-card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/project2/800/520" class="card-img-top" alt="Portfolio">
+            <div class="card-body">
+              <h5 class="card-title">Portfolio Site</h5>
+              <p class="card-text text-muted">Sections, smooth scroll, and sticky navbar.</p>
+              <div class="d-flex gap-2">
+                <a href="#" class="btn btn-outline-primary btn-sm">Live</a>
+                <a href="#" class="btn btn-outline-secondary btn-sm">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <article class="card project-card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/project3/800/520" class="card-img-top" alt="Blog UI">
+            <div class="card-body">
+              <h5 class="card-title">Blog UI</h5>
+              <p class="card-text text-muted">Cards, typography, spacing & color system.</p>
+              <div class="d-flex gap-2">
+                <a href="#" class="btn btn-outline-primary btn-sm">Live</a>
+                <a href="#" class="btn btn-outline-secondary btn-sm">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-pad bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-center">Contact</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <form class="row g-3 contact-form">
+            <div class="col-md-6">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control" placeholder="Your name">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="you@example.com">
+            </div>
+            <div class="col-12">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" placeholder="Write your message..."></textarea>
+            </div>
+            <div class="col-12 d-grid d-sm-flex gap-2">
+              <button type="submit" class="btn btn-primary">Send</button>
+              <button type="reset" class="btn btn-outline-secondary">Clear</button>
+            </div>
+          </form>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top">
+    <div class="container text-center">
+      <div class="footer-small">© <span id="year"></span> PRIYA — Built with Bootstrap 5</div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
